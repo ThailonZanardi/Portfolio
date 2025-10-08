@@ -6,8 +6,9 @@ header{
   background-color: rgb(41, 53, 231);
   text-align: center;
   color: white;
-  padding: 24px;
+  padding: 24px;  /* distanciando da borda do header */
 }
+
 
 #Objetivo {
   padding: 26px;        
@@ -30,6 +31,7 @@ header{
   line-height: 1.6;       
 }
 
+/* animando a borda dos elementos */
 #Objetivo:hover {
   border-color: #000000;                   
   box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
@@ -88,7 +90,7 @@ header{
 }
 #menu details:hover{
   border-color: #000000;                  
-  background-color: #c8daee;        
+  background-color: #c8daee; /* mudando a cor da do menu recolhivel para facilitar a vizualização */
   box-shadow: 0 4px 12px rgba(207, 209, 212, 0.2); 
 }
 
