@@ -1,0 +1,177 @@
+body{
+  background-color: #f3f4f6;
+}
+
+header{
+  background-color: rgb(41, 53, 231);
+  text-align: center;
+  color: white;
+  padding: 24px;
+}
+
+#Objetivo {
+  padding: 26px;        
+  max-width: 768px;       
+  margin: 20px auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+}
+
+
+#Objetivo h1 {
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem;  
+}
+
+#Objetivo p {
+  line-height: 1.6;       
+}
+
+#Objetivo:hover {
+  border-color: #000000;                   
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
+}
+
+#competencias{
+  padding: 26px;        
+  max-width: 768px;       
+  margin: 20px auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); 
+}
+
+#competencias h1 {
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem;  
+}
+
+#competencias:hover {
+  border-color: #5a5959;                   
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
+}
+
+#menu{
+  padding: 20px;        
+  max-width: 768px;       
+  margin:auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  
+}
+
+#menu:hover{
+  border-color: #000000;                   
+  box-shadow: 0 4px 12px rgba(207, 209, 212, 0.2); 
+}
+
+#menu h1{
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem
+  
+}
+
+#menu details{
+  font-size: 18px;
+  margin-bottom: 8px;
+  border: 1.5px solid #9e9999; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+
+}
+#menu details:hover{
+  border-color: #000000;                  
+  background-color: #c8daee;        
+  box-shadow: 0 4px 12px rgba(207, 209, 212, 0.2); 
+}
+
+
+#menu ol{
+  padding: 20px;        
+  max-width: 768px;       
+  margin:auto;
+  
+}
+
+#menu h6{
+  font-size: 14px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+
+#projetos{
+  padding: 26px;        
+  max-width: 768px;       
+  margin: 20px auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#projetos h1 {
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem;  
+}
+
+#projetos:hover {
+  border-color: #000000;                   
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
+}
+
+#formacao{
+  padding: 26px;        
+  max-width: 768px;       
+  margin: 20px auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#formacao h1 {
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem; 
+}
+
+#formacao:hover {
+  border-color: #000000;                   
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
+}
+
+#idiomas{
+  padding: 26px;        
+  max-width: 768px;       
+  margin: 20px auto;
+  border: 1.5px solid #ccc; 
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); 
+  
+}
+
+#idiomas h1 {
+  font-size: 24px;       
+  font-weight: 600;        
+  margin-bottom: 0.5rem;  
+}
+
+#idiomas:hover {
+  border-color: #000000;                   
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2); 
+}
+
+footer{
+  background-color: rgb(41, 53, 231);
+  text-align: center;
+  color: white;
+  padding: 24px;
+}
