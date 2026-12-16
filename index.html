@@ -1,142 +1,258 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Importar Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thailon Zanardi — Desenvolvedor em Formação</title>
+  <meta name="description" content="Portfólio de Thailon Vinicius Rodrigues Zanardi, desenvolvedor em formação com experiência em CRM, automações e JavaScript.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2935e7">
+
+  <!-- Compartilhamento (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thailon Zanardi — Desenvolvedor em Formação">
+  <meta property="og:description" content="CRM, automações e integrações. JavaScript e TypeScript.">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232935e7'/><text x='50' y='68' font-size='52' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>TZ</text></svg>">
+
+  <!-- Roda antes de pintar a tela: troca no-js por js (sem JS a classe fica
+       no-js e nada some) e restaura o tema salvo, evitando a piscada de tema
+       errado que acontecia quando isso ficava no script.js com defer. -->
+  <script>
+    document.documentElement.classList.replace('no-js','js');
+    try {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <!-- Fazer cabeçalho -->
-    <header>
-        <h1 class="text-3xl font-bold"> Thailon Vinicius Rodrigues Zanardi</h1>
-        <p class="text-lg">Desenvolvedor em Formação | CRM e JavaScript</p>
-        <div class="mt-2">
-            <a href="https://github.com/ThailonZanardi" class="mx-2 underline">GitHub</a> |
-            <a href="https://www.linkedin.com/in/thailon-vinicius-rodrigues-zanardi-0a2146172/" class="mx-2 underline">LinkedIn</a>
-        </div>
-        <div class="mt-3">
-            <p>Joinville - SC</p>
-        </div>
-    </header>
-    <br>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <div id="Objetivo">
-        <h1>Objetivo</h1>
-        <p>Desenvolvedor em formação, com experiência em CRM, automações e integrações, 
-            buscando aplicar conhecimentos em JavaScript e TypeScript no desenvolvimento de 
-            sistemas e soluções tecnológicas. Destaque em suporte técnico, análise de dados e 
-            otimização de processos. 
+  <div class="layout">
+    <!-- ============ LATERAL ============ -->
+    <header class="sidebar">
+      <div class="sidebar__inner">
+        <div class="monogram" aria-hidden="true">TZ</div>
+        <h1 class="name">Thailon Vinicius<br>Rodrigues Zanardi</h1>
+        <p class="role">Desenvolvedor em formação<br><span>CRM &amp; JavaScript</span></p>
+
+        <p class="location">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Joinville, SC
         </p>
-    </div>
 
-     <div id="competencias">
-        <h1>Competências Técnicas</h1>
-        <ol>
-            <li><b>Linguagens:</b> Java, Python, JavaScript, TypeScript, C#, C++, SQLite, HTML, CSS.</li>
-            <li><b>Ferramentas:</b> HubSpot, Zapier, GitHub, Visual Studio Code, DBeaver.</li>
-            <li><b>Habilidades:</b> Análise de dados, Integração de APIs, Automação de processos.</li>
+        <nav class="nav" aria-label="Seções">
+          <ul>
+            <li><a href="#objetivo"><span class="nav__n">01</span>Objetivo</a></li>
+            <li><a href="#competencias"><span class="nav__n">02</span>Competências</a></li>
+            <li><a href="#experiencia"><span class="nav__n">03</span>Experiência</a></li>
+            <li><a href="#projetos"><span class="nav__n">04</span>Projetos</a></li>
+            <li><a href="#formacao"><span class="nav__n">05</span>Formação</a></li>
+            <li><a href="#idiomas"><span class="nav__n">06</span>Idiomas</a></li>
+          </ul>
+        </nav>
+
+        <ul class="social">
+          <li><a href="https://github.com/ThailonZanardi" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/thailon-vinicius-rodrigues-zanardi-0a2146172/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="mailto:zanardi.th@gmail.com">E-mail <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ============ CONTEÚDO ============ -->
+    <main id="conteudo" class="content" tabindex="-1">
+
+      <section id="objetivo" class="section reveal">
+        <h2 class="section__title"><span>01</span>Objetivo</h2>
+        <p class="lead">
+          Desenvolvedor em formação, com experiência em <strong>CRM, automações e integrações</strong>,
+          buscando aplicar conhecimentos em <strong>JavaScript e Ruby</strong> no desenvolvimento
+          de sistemas e soluções tecnológicas.
+        </p>
+        <p>Destaque em suporte técnico, análise de dados e otimização de processos.</p>
+      </section>
+
+      <section id="competencias" class="section reveal">
+        <h2 class="section__title"><span>02</span>Competências técnicas</h2>
+        <dl class="skills">
+          <div class="skills__group">
+            <dt>Linguagens</dt>
+            <dd>
+              <ul class="tags">
+                <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Ruby</li>
+                <li>C#</li><li>C++</li><li>MariaDB</li><li>HTML</li><li>CSS</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skills__group">
+            <dt>Ferramentas</dt>
+            <dd>
+              <ul class="tags">
+                <li>HubSpot</li><li>Zapier</li><li>GitHub</li><li>BitbucketPre</li><li>VS Code</li><li>DBeaver</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="skills__group">
+            <dt>Habilidades</dt>
+            <dd>
+              <ul class="tags">
+                <li>Análise de dados</li><li>Integração de APIs</li><li>Automação de processos</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="experiencia" class="section reveal">
+        <h2 class="section__title"><span>03</span>Experiência profissional</h2>
+        <ol class="timeline">
+
+          <li class="timeline__item">
+            <details class="job" open>
+              <summary>
+                <h3>Analista de CRM</h3>
+                <span class="timeline__org">300 Franchising Exponencial</span>
+                <span class="timeline__date">mar/2024 – fev/2025</span>
+              </summary>
+              <ul class="job__list">
+                <li>Desenvolvimento de automações no CRM HubSpot com integrações via Zapier.</li>
+                <li><strong>Criação e otimização de gráficos:</strong> desenvolvimento de gráficos para comparação de metas.</li>
+                <li><strong>Otimização de retorno de ligações:</strong> soluções para melhorar o tempo de resposta dos vendedores, reduzindo a perda de leads e aumentando a taxa de conversão.</li>
+                <li><strong>Correção de falhas no funil:</strong> identificação e correção de movimentações incorretas de leads no HubSpot, aumentando a integridade dos dados e a confiabilidade das análises comerciais.</li>
+                <li><strong>Gestão de duplicidade de leads:</strong> solução que identificava se o lead já havia sido cadastrado e exibia a etapa mais avançada do funil em que ele se encontrava, evitando perda de histórico e melhorando a eficiência da equipe de vendas.</li>
+                <li>Criação de relatórios automatizados para otimizar processos de análise de desempenho.</li>
+                <li>Treinamento de usuários e suporte técnico à equipe interna.</li>
+                <li>Realização de checklists e monitoramento do sistema com foco em análise de dados.</li>
+                <li>Documentação de processos e melhorias para o CRM.</li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="timeline__item">
+            <details class="job">
+              <summary>
+                <h3>Conferente</h3>
+                <span class="timeline__org">DuGu Atacadista</span>
+                <span class="timeline__date">out/2020 – ago/2022</span>
+              </summary>
+              <ul class="job__list">
+                <li>Gestão e conferência de entrada e saída de mercadorias.</li>
+                <li>Organização de estoque e apoio no fluxo logístico.</li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="timeline__item">
+            <details class="job">
+              <summary>
+                <h3>Estagiário</h3>
+                <span class="timeline__org">Procuradoria-Geral da República</span>
+                <span class="timeline__date">jul/2019 – set/2020</span>
+              </summary>
+              <ul class="job__list">
+                <li>Suporte administrativo.</li>
+                <li>Digitalização de processos.</li>
+                <li>Organização de arquivos e trâmites entre unidades.</li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="timeline__item">
+            <details class="job">
+              <summary>
+                <h3>Menor Aprendiz</h3>
+                <span class="timeline__org">Plasticoville</span>
+                <span class="timeline__date">jan/2018 – mai/2019</span>
+              </summary>
+              <ul class="job__list">
+                <li>Apoio administrativo.</li>
+                <li>Conferência de entrada de mercadorias.</li>
+                <li>Controle e organização de mercadorias.</li>
+              </ul>
+            </details>
+          </li>
+
         </ol>
-    </div>
+      </section>
 
-    <div id="menu">
-        <h1>Experiência Profissional</h1>
-        
-        <!-- menu recolhivel -->
-        <details>  
-            <!-- tópico do menu recolhivel -->
-            <summary>300 Franchising Exponencial — Analista de CRM </summary>
-            <!-- lista ordenanda dos elementos -->
-            <ol>
-                <h6>mar/2024 – fev/2025 </h6>
-                <li>- Desenvolvimento de automações em CRM HubSpot utilizando com integrações com Zapier.</li>
-                <li>- Criação e otimização de gráficos: desenvolvimento de gráficos para comparações de metas.</li>
-                <li>- Otimização de retorno de ligações: desenvolvi soluções para melhorar o tempo de resposta 
-                    dos vendedores, reduzindo a perda de leads e aumentando a taxa de conversão. </li>
-                <li>- Correção de falhas no funil: identifiquei e corrigi movimentações incorretas de leads no 
-                    HubSpot, aumentando a integridade dos dados e a confiabilidade das análises comerciais.</li>
-                <li>- Gestão de duplicidade de leads: implementei uma solução que identificava se o lead já 
-                    havia sido cadastrado anteriormente e exibia a etapa mais avançada do funil em que ele se 
-                    encontrava, evitando perda de histórico e melhorando a eficiência da equipe de vendas. </li>
-                <li>- Criação de relatórios automatizados para otimizar processos de análise de desempenho. </li>
-                <li>- Treinamento de usuários e suporte técnico à equipe interna. </li>
-                <li>- Realização de CheckLists e monitoramento no sistema com foco em análise de dados para 
-                    otimização do uso do sistema. </li>
-                <li>- Documentação de processos e melhorias para o CRM.</li>
-                <br>
-            </ol>
-        </details>
+      <section id="projetos" class="section reveal">
+        <h2 class="section__title"><span>04</span>Projetos</h2>
+        <ul class="projects">
+          <li>
+            <a class="project" href="https://github.com/ThailonZanardi/To-do-list" target="_blank" rel="noopener">
+              <h3 class="project__name">To-Do List</h3>
+              <p class="project__desc">Lista de tarefas para adicionar, concluir e remover itens.</p>
+              <ul class="project__stack" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <span class="project__cta">Ver no GitHub <span aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://github.com/ThailonZanardi/Portfolio" target="_blank" rel="noopener">
+              <h3 class="project__name">Portfólio</h3>
+              <p class="project__desc">Este site: responsivo, acessível e funcional sem JavaScript.</p>
+              <ul class="project__stack" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <span class="project__cta">Ver no GitHub <span aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="https://github.com/ThailonZanardi/Sistema-de-login" target="_blank" rel="noopener">
+              <h3 class="project__name">Sistema de Login</h3>
+              <p class="project__desc">Cadastro e autenticação de usuários.</p>
+              <ul class="project__stack" aria-label="Tecnologias"><li>Python</li></ul>
+              <span class="project__cta">Ver no GitHub <span aria-hidden="true">→</span></span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
-        <details>
-            <summary>DuGu Atacadista — Conferente </summary>
-            <ol>
-                <h6>out/2020 – ago/2022</h6>
-                <li>- Gestão e conferência de entrada e saída de mercadorias. </li>
-                <li>- Organização de estoque e apoio no fluxo logístico.</li>
-                <br>
-            </ol>
-        </details>
-
-        <details>
-            <summary>Procuradoria Geral da República Nacional — Estagiário</summary>
-            <ol>
-                <h6>jul/2019 – set/2020 </h6>
-                <li>- Suporte administrativo. </li>
-                <li>- Digitalização de processos. </li>
-                <li>- Organização de arquivos e trâmites entre unidades. </li>
-                <br>
-            </ol>
-        </details>
-
-        <details>
-            <summary>Plasticoville — Menor Aprendiz</summary>
-            <ol>
-                <h6>jan/2018 – mai/2019</h6>
-                <li>- Apoio administrativo.</li>
-                <li>- Conferência de entrada de mercadorias. </li>
-                <li>- Controle e organização de mercadorias. </li>
-                <br>
-            </ol>
-        </details>
-    </div>
-
-    <div id="projetos">
-        <h1>Projetos</h1>
-        <ol>
-            <li><a href="https://github.com/ThailonZanardi/To-do-list">To-Do-List (HTML, CSS e JavaScript)</a></li>
-            <li><a href="https://github.com/ThailonZanardi/Portfolio">Portfólio (HTML e CSS)</a></li>
-            <li><a href="https://github.com/ThailonZanardi/Sistema-de-login">Sistema de Login (Python)</a></li>
+      <section id="formacao" class="section reveal">
+        <h2 class="section__title"><span>05</span>Formação acadêmica</h2>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+            <p class="timeline__org">Univille</p>
+            <p class="timeline__date"><time datetime="2022">2022</time> – <time datetime="2025">2025</time></p>
+          </li>
+          <li class="timeline__item">
+            <h3>Ensino Fundamental e Médio</h3>
+            <p class="timeline__org">E.E.B. Giovani Pasqualini Faraco</p>
+          </li>
         </ol>
-    </div>
+      </section>
 
-    <div id="formacao">
-        <h1>Formação Academica</h1>
-        <ol>
-            <li><b>Univille</b> — Tecnólogo em Análise e Desenvolvimento de Sistemas (2022 – 2025)</li>
-            <li><b>E.E.B. Giovani Pasqualini Faraco</b> — Ensino Fundamental e Médio</li>
-        </ol>
+      <section id="idiomas" class="section reveal">
+        <h2 class="section__title"><span>06</span>Idiomas</h2>
+        <ul class="langs">
+          <li>
+            <span class="langs__name">Português</span>
+            <span class="langs__level">Nativo</span>
+            <meter min="0" max="4" value="4" aria-label="Português: nativo">Nativo</meter>
+          </li>
+          <li>
+            <span class="langs__name">Inglês</span>
+            <span class="langs__level">Básico/Intermediário</span>
+            <meter min="0" max="4" value="1.5" aria-label="Inglês: básico a intermediário">Básico/Intermediário</meter>
+          </li>
+        </ul>
+      </section>
 
-    </div>
-
-    <div id="idiomas">
-        <h1>Idiomas</h1>
-        <ol>
-            <li><b>Português</b> — Nativo</li>
-            <li><b>Inglês</b> — Intermediário</li>
-        </ol>
-    </div>
-
-    <footer>
-        <div>
-            <ol>
-                <li>Joinville - SC</li>
-                <li>Contato: zanardi.th@gmail.com  |  (47) 99790-7417</li>
-            </ol>
+      <footer class="contact reveal" id="contato">
+        <h2>Vamos conversar?</h2>
+        <p>Aberto a oportunidades como desenvolvedor júnior ou analista de CRM.</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:zanardi.th@gmail.com" data-copy="zanardi.th@gmail.com">zanardi.th@gmail.com</a>
+          <a class="btn" href="tel:+5547997907417">(47) 99790-7417</a>
         </div>
-    </footer>
+        <p class="contact__small">Joinville, SC · © 2026 Thailon Zanardi</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
